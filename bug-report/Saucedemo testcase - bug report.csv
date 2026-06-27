@@ -1,0 +1,18 @@
+﻿Bug ID,Linked TC ID,Bug Title,Severity,Priority,Status,Attachment,Raised By,Date Raised,Note
+BUG-001,TC-LP-015,[Login Page] Account not locked out after multiple failed attempts,High,High,New,Attachments/BUG-001.mp4,Huynh Huy Hoang,26/02/2026,
+BUG-002,TC-LP-020,[Login Page] Back button after login redirects to login page,Medium,Medium,New,Attachments/BUG-002.mp4,Huynh Huy Hoang,26/02/2026,
+BUG-003,TC-HP-001,[Home Page] Incorrect product name format for Test.allTheThings() T-Shirt (Red),Low,Medium,New,Attachments/BUG-003.png,Huynh Huy Hoang,26/02/2026,
+BUG-004,TC-HP-003,[Home Page] Unknown syntax in Sauce Labs Backpack description,Low,Medium,New,Attachments/BUG-004.png,Huynh Huy Hoang,26/02/2026,
+BUG-005,TC-HP-008,[Home Page] Sorting resets to default after page refresh,Medium,Medium,New,Attachments/BUG-005.mp4,Huynh Huy Hoang,26/02/2026,
+BUG-006,TC-HP-013,[Home Page] 'All Items' menu item is unresponsive and not highlighted,Medium,Low,New,Attachments/BUG-006.png,Huynh Huy Hoang,26/02/2026,
+BUG-007,TC-HP-018,[Home Page] Incorrect product images (dog picture displayed),Medium,Medium,New,Attachments/BUG-007.png,Huynh Huy Hoang,26/02/2026,
+BUG-008,TC-HP-019,[Home Page] Distorted UI layout and misaligned Add to cart buttons,High,High,New,Attachments/BUG-008.png,Huynh Huy Hoang,26/02/2026,
+BUG-009,TC-HP-020,"[Home Page] Sorting filter and ""remove"" buttons are unresponsive",High,High,New,Attachments/Bug-009.mp4,Huynh Huy Hoang,26/02/2026,
+BUG-010,TC-CP-006,[Cart] Empty cart message is not displayed when check out without any items,High,High,New,Attachments/BUG-010.mp4,Huynh Huy Hoang,26/02/2026,
+BUG-011,TC-CKO-004,[Checkout] Accepts invalid inputs without error message,Medium,Medium,New,Attachments/BUG-011.mp4,Huynh Huy Hoang,26/02/2026,
+BUG-012,TC-CKO-007,[Checkout] Shipment serial numbers do not change for new orders,Medium,Medium,New,"Attachments/Bug-012.1.png, Attachments/Bug-012.2.png",Huynh Huy Hoang,26/02/2026,
+BUG-013,TC-CKO-008,[Checkout] Missing delivery address input field,High,High,By Design,Attachments/BUG-013-014.mp4,Huynh Huy Hoang,26/02/2026,"SauceDemo is a simplified demo site — static shipment serial numbers may be intentional. However, logged as a bug since dynamic order tracking is standard e-commerce behavior and no official spec confirms this is by design."
+BUG-014,TC-CKO-009,[Checkout] Missing payment method options,High,High,By Design,Attachments/BUG-013-014.mp5,Huynh Huy Hoang,26/02/2026,SauceDemo is a simplified demo site — delivery address input is likely excluded intentionally to keep the checkout flow minimal. Logged for completeness; may not be a defect in production context.
+BUG-015,TC-CKO-015,[Checkout] Purchase completes with an empty cart,High,High,By Design,Attachments/BUG-015.mp4,Huynh Huy Hoang,46197,"Same rationale as BUG-014 — payment method selection is absent by design in this demo environment. Logged for documentation purposes only; not expected to be fixed.
+
+"
