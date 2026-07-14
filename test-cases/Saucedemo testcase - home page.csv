@@ -1,107 +1,117 @@
-TC ID,Role,Test case,Pre-Conditions,Steps ,Test Data,Environment,Expected result ,Actual Result,Pass/Fail,Note
+TC ID,Role,Test case,Pre-Conditions,Steps ,Test Data,Environment,Automation Status,Expected result ,Actual Result,Pass/Fail,Note
 TC-HP-001,standard_user,Verify that each product has the correct name,User is logged out,"1 - Go to ""https://www.saucedemo.com/""
 2 - Enter valid username and password
 3 - Click Login button","username: standard_user
-password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13","All the products names are displayed with in a format ""Sauce Labs"" + ""The product name "" ","All products names are displayed in the correct format except the product ""Test.allTheThings() T-Shirt (Red)"" doesn't follow the formating ",Fail,
+password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,"All the products names are displayed with in a format ""Sauce Labs"" + ""The product name "" ","All products names are displayed in the correct format except the product ""Test.allTheThings() T-Shirt (Red)"" doesn't follow the formating ",Fail,
 TC-HP-002,standard_user,Verify that each product has the correct price format,User is logged out,"1 - Go to ""https://www.saucedemo.com/""
 2 - Enter valid username and password
 3 - Click Login button","username: standard_user
-password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13","The products prices are displayed with in a format ""$XX.XX""",All products prices are displayed in a correct format,Pass,
+password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,"The products prices are displayed with in a format ""$XX.XX""",All products prices are displayed in a correct format,Pass,
 TC-HP-003,standard_user,Verify that each product has the correct description details,User is logged out,"1 - Go to ""https://www.saucedemo.com/""
 2 - Enter valid username and password
 3 - Click Login button","username: standard_user
-password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",All the product description should be related to the product and doesn't have any language mistake ,"All product discreptions are related to the the products except the products ""Sauce Labs Backpack"" contains unknown syntax ""carry.allTheThings()"" ",Fail,
+password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Skipped,All the product description should be related to the product and doesn't have any language mistake ,"All product discreptions are related to the the products except the products ""Sauce Labs Backpack"" contains unknown syntax ""carry.allTheThings()"" ",Fail,
 TC-HP-004,standard_user,Verify Name (A to Z) sorting,User is logged out,"1 - Go to ""https://www.saucedemo.com/""
 2 - Enter valid username and password
 3 - Click Login button
 4 - Click on the sorting select 
 5 - Select Name (A - Z) (default)","username: standard_user
-password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Products should be sorted alphabetically in ascending order (A-Z),Products are sorted alphabetically in ascending order (A-Z),Pass,
+password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,Products should be sorted alphabetically in ascending order (A-Z),Products are sorted alphabetically in ascending order (A-Z),Pass,
 TC-HP-005,standard_user,Verify Name (Z to A) sorting,User is logged out,"1 - Go to ""https://www.saucedemo.com/""
 2 - Enter valid username and password
 3 - Click Login button
 4 - Click on the sorting select 
 5 - Select Name (Z - A) ","username: standard_user
-password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Products should be sorted alphabetically in descending order (Z-A),Products are sorted alphabetically in descending order (Z-A),Pass,
+password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,Products should be sorted alphabetically in descending order (Z-A),Products are sorted alphabetically in descending order (Z-A),Pass,
 TC-HP-006,standard_user,Verify Price (low to high) sorting,User is logged out,"1 - Go to ""https://www.saucedemo.com/""
 2 - Enter valid username and password
 3 - Click Login button
 4 - Click on the sorting select 
 5 - Select Price (low to high)","username: standard_user
-password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Products should be sorted by price in ascending order ($ lowest to highest),Products are sorted by price in ascending order ($ lowest to highest),Pass,
+password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,Products should be sorted by price in ascending order ($ lowest to highest),Products are sorted by price in ascending order ($ lowest to highest),Pass,
 TC-HP-007,standard_user,Verify Price (high to low) sorting,User is logged out,"1 - Go to ""https://www.saucedemo.com/""
 2 - Enter valid username and password
 3 - Click Login button
 4 - Click on the sorting select 
 5 - Select Price (high to low)","username: standard_user
-password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Products should be sorted by price in descending order Price (high to low),Products are sorted by price in descending order Price (high to low),Pass,
+password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,Products should be sorted by price in descending order Price (high to low),Products are sorted by price in descending order Price (high to low),Pass,
 TC-HP-008,standard_user,Verify sorting persists on page refresh,User is logged out,"1 - Go to ""https://www.saucedemo.com/""
 2 - Enter valid username and password
 3 - Click Login button
 4 - Click on the sorting select 
 5 - Select Price (low to high)
 6 - Refresh the page ","username: standard_user
-password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",The products should remain in the same sorting order ,The products sorting return to the default sorting (Name (A - Z)),Fail,See BUG-005
+password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,The products should remain in the same sorting order ,The products sorting return to the default sorting (Name (A - Z)),Fail,See BUG-005
 TC-HP-009,standard_user,Verify the user is redirected to the PDP of each product,User is logged out,"1 - Go to ""https://www.saucedemo.com/""
 2 - Enter valid username and password
 3 - Click Login button
 4 - Click on the product ""Sauce Labs Backpack""","username: standard_user
-password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",The user should be redirected to the PDP of each product succesfully ,The user is redirected to the PDP of each product succesfully ,Pass,
+password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,The user should be redirected to the PDP of each product succesfully ,The user is redirected to the PDP of each product succesfully ,Pass,
 TC-HP-010,standard_user,"Verify the functionality of the ""Add to cart"" button",User is logged out,"1 - Go to ""https://www.saucedemo.com/""
 2 - Enter valid username and password
 3 - Click Login button
 4 - Click on add to cart button for each product ","username: standard_user
-password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13"," The product should be added to the cart successfully and the button ""Add To Cart ""is converted to a ""Remove"" button with red name and border and a number of elment added should appear on cart icon."," The product is added to the cart successfully and the button ""Add To Cart ""is converted to a ""Remove"" button with red name and border and a number of elment added should appear on cart icon.",Pass,
+password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both," The product should be added to the cart successfully and the button ""Add To Cart ""is converted to a ""Remove"" button with red name and border and a number of elment added should appear on cart icon."," The product is added to the cart successfully and the button ""Add To Cart ""is converted to a ""Remove"" button with red name and border and a number of elment added should appear on cart icon.",Pass,
 TC-HP-011,standard_user,"Verify the functionality of the ""Remove"" button that appears after adding a product to the cart",User is logged out,"1 - Go to ""https://www.saucedemo.com/""
 2 - Enter valid username and password
 3 - Click Login button","username: standard_user
-password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13","The product should be removed from the cart and the button ""Remove"" should return to ""Add to cart button"" and the number that appear on the cart icon should decrease by 1 .","The product is removed from the cart and the button ""Remove"" returns to ""Add to cart button"" and the number that appear on the cart icon is decreased by 1 .",Pass,
+password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,"The product should be removed from the cart and the button ""Remove"" should return to ""Add to cart button"" and the number that appear on the cart icon should decrease by 1 .","The product is removed from the cart and the button ""Remove"" returns to ""Add to cart button"" and the number that appear on the cart icon is decreased by 1 .",Pass,
 TC-HP-012,standard_user,Verify the burger menu functionality,User is logged out,"1 - Go to ""https://www.saucedemo.com/""
 2 - Enter valid username and password
 3 - Click Login button
 4 - Click ont the menu button ","username: standard_user
-password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13","A side menu should open contains this labbels ""All items"" , ""About"" ,""Logout"", ""reset app state""","A side menu opens contains this labbels ""All items"" , ""About"" ,""Logout"", ""reset app state""",Pass,
+password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,"A side menu should open contains this labbels ""All items"" , ""About"" ,""Logout"", ""reset app state""","A side menu opens contains this labbels ""All items"" , ""About"" ,""Logout"", ""reset app state""",Pass,
 TC-HP-013,standard_user,"Verify functionality of the side menu item ""All Items""",User is logged out,"1 - Go to ""https://www.saucedemo.com/""
 2 - Enter valid username and password
 3 - Click Login button
 4 - Click ont the menu button 
 5 - Click on ""All items "" ","username: standard_user
-password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",All items lable should be highlighted because it refer to the all items on home page ,All items lable is not highlighted and their is no action happen after clicking on it ,Fail,See BUG-006
+password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Manual,All items lable should be highlighted because it refer to the all items on home page ,All items lable is not highlighted and their is no action happen after clicking on it ,Fail,See BUG-006
 TC-HP-014,standard_user,"Verify functionality of the side menu item ""About""",User is logged out,"1 - Go to ""https://www.saucedemo.com/""
 2 - Enter valid username and password
 3 - Click Login button
 4 - Click ont the menu button 
 5 - Click on ""About "" ","username: standard_user
-password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13", The user should be redirected to About page of swag labs, The user is redirected to About page of swag labs,Pass,
+password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both, The user should be redirected to About page of swag labs, The user is redirected to About page of swag labs,Pass,
 TC-HP-015,standard_user,"Verify functionality of the side menu item ""Logout""",User is logged out,"1 - Go to ""https://www.saucedemo.com/""
 2 - Enter valid username and password
 3 - Click Login button
 4 - Click ont the menu button 
 5 - Click on ""Logout "" ","username: standard_user
-password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13", The user should be logged out from the website and redirected to the login page , The user is logged out from the website and redirected to the login page ,Pass,
+password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both, The user should be logged out from the website and redirected to the login page , The user is logged out from the website and redirected to the login page ,Pass,
 TC-HP-016,standard_user,"Verify functionality of the side menu item ""Reset App State""",User is logged out,"1 - Go to ""https://www.saucedemo.com/""
 2 - Enter valid username and password
 3 - Click Login button
 4 - Click ont the menu button 
 5 - Click on ""Reset App State"" ","username: standard_user
-password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",The website should be reset and all products added to cart or any sorting is applied will be reset to default .,The website is reset and all products added to cart or any sorting is applied will be reset to default .,Pass,
+password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,The website should be reset and all products added to cart or any sorting is applied will be reset to default .,The website is reset and all products added to cart or any sorting is applied will be reset to default .,Pass,
 TC-HP-017,standard_user,Verify functionality of the cart icon,User is logged out,"1 - Go to ""https://www.saucedemo.com/""
 2 - Enter valid username and password
 3 - Click Login button
 4 - Click ont the menu button 
 5 - Click on cart icon ","username: standard_user
-password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",The user should be redirected to Cart page succesfully ,The user should be redirected to Cart page succesfully ,Pass,
+password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,The user should be redirected to Cart page succesfully ,The user should be redirected to Cart page succesfully ,Pass,
 TC-HP-018,problem_user,Verify the accuracy of product images,User is logged out,"1 - Go to ""https://www.saucedemo.com/""
 2 - Enter problem username 
 3 - Enter valid password 
 4 - Click Login button","username: problem_user
-password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",The system displays the correct image for each product,The system displays incorrect images (shows a picture of a dog instead of the actual product images),Fail,"UI bugs are expected/intentional per design, also see BUG-007"
+password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Skipped,The system displays the correct image for each product,The system displays incorrect images (shows a picture of a dog instead of the actual product images),Fail,"UI bugs are expected/intentional per design, also see BUG-007"
 TC-HP-019,visual_user,"Verify the UI layout of the product grid and ""Add to cart"" buttons",User is logged out,"1 - Go to ""https://www.saucedemo.com/""
 2 - Enter valid username and password
 3 - Click Login button","username: visual_user
-password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13","The UI layout is displayed correctly, with elements properly aligned and buttons in their standard positions","The UI layout is distorted, and the ""Add to cart"" buttons are misaligned or shifted from their standard positions",Fail,"UI bugs are expected/intentional per design, also see BUG-008"
+password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Skipped,"The UI layout is displayed correctly, with elements properly aligned and buttons in their standard positions","The UI layout is distorted, and the ""Add to cart"" buttons are misaligned or shifted from their standard positions",Fail,"UI bugs are expected/intentional per design, also see BUG-008"
 TC-HP-020,error_user,"Verify the responsiveness of the Sorting filter and ""remove"" buttons",User is logged out,"1 - Go to ""https://www.saucedemo.com/""
 2 - Enter valid username and password
 3 - Click Login button
 4 - Click on the sorting dropdown menu and the ""Add to cart"" button, then click ""remove""","username: error_user
-password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13","All buttons, including the sorting filter and ""remove"", respond correctly when clicked",remove button and filter dropdown do not respond when clicked (functional error),Fail,"UI bugs are expected/intentional per design, also see BUG-009"
+password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,"All buttons, including the sorting filter and ""remove"", respond correctly when clicked",remove button and filter dropdown do not respond when clicked (functional error),Fail,"UI bugs are expected/intentional per design, also see BUG-009"
+TC-HP-021,standard_user,Verify cart badge counter increments sequentially across multiple item additions,User is logged in,N/A — See automation script,See testData.ts,"Windows 11, Microsoft Edge 150.0.4078.14",Playwright,"Badge shows ""1"" after first item added, ""2"" after second item added",N/A — See Playwright report,Pass,Automation Only
+TC-HP-022,standard_user,Verify cart badge disappears completely when all items are removed,"User is logged in, at least 1 item in cart",N/A — See automation script,See testData.ts,"Windows 11, Microsoft Edge 150.0.4078.15",Playwright,Cart badge hidden after last item removed,N/A — See Playwright report,Pass,Automation Only
+TC-HP-023,standard_user,Verify sidebar navigation can be closed via dismiss button,"User is logged in, sidebar is open",N/A — See automation script,See testData.ts,"Windows 11, Microsoft Edge 150.0.4078.16",Playwright,Sidebar closes and all menu items are hidden,N/A — See Playwright report,Pass,Automation Only
+TC-HP-024,standard_user,Verify cart badge persists after navigating to PDP and returning to homepage,"User is logged in, 1 item in cart",N/A — See automation script,See testData.ts,"Windows 11, Microsoft Edge 150.0.4078.17",Playwright,Cart badge still shows correct count after returning from PDP,N/A — See Playwright report,Pass,Automation Only
+TC-HP-025,standard_user,Verify cart badge updates immediately after Reset App State,"User is logged in, items in cart",N/A — See automation script,See testData.ts,"Windows 11, Microsoft Edge 150.0.4078.18",Playwright,Cart badge disappears immediately — no page refresh required,N/A — See Playwright report,Pass,Automation Only
+TC-HP-026,standard_user,Verify footer Twitter icon href destination,User is logged in,N/A — See automation script,See testData.ts,"Windows 11, Microsoft Edge 150.0.4078.19",Playwright,Twitter icon href points to official Swag Labs Twitter URL,N/A — See Playwright report,Pass,Automation Only
+TC-HP-027,standard_user,Verify footer Facebook icon href destination,User is logged in,N/A — See automation script,See testData.ts,"Windows 11, Microsoft Edge 150.0.4078.20",Playwright,Facebook icon href points to official Swag Labs Facebook URL,N/A — See Playwright report,Pass,Automation Only
+TC-HP-028,standard_user,Verify footer LinkedIn icon href destination,User is logged in,N/A — See automation script,See testData.ts,"Windows 11, Microsoft Edge 150.0.4078.21",Playwright,LinkedIn icon href points to official Swag Labs LinkedIn URL,N/A — See Playwright report,Pass,Automation Only
+TC-HP-029,standard_user,Verify footer copyright notation contains correct brand and year,User is logged in,N/A — See automation script,See testData.ts,"Windows 11, Microsoft Edge 150.0.4078.22",Playwright,"Footer copyright text contains ""Sauce Labs"" and current year ""2026""",N/A — See Playwright report,Pass,Automation Only
+TC-HP-030,N/A,Verify route guard redirects unauthenticated user away from inventory page,"User is logged out, cookies cleared",N/A — See automation script,See testData.ts,"Windows 11, Microsoft Edge 150.0.4078.23",Playwright,Navigating to inventory.html redirects to login page,N/A — See Playwright report,Pass,Automation Only

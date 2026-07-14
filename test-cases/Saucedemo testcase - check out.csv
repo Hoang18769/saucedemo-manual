@@ -1,8 +1,8 @@
-TC ID,Role,Test case,Pre-Conditions,Steps ,Test Data,Environment,Expected result ,Actual Result,Pass/Fail,Note
+TC ID,Role,Test case,Pre-Conditions,Steps ,Test Data,Environment,Automation Status,Expected result ,Actual Result,Pass/Fail,Note
 TC-CKO-001,standard_user,verify checkout button funcanlity (clickable + redirection) in cart page ,User is logged in with standard user information,"1 - Go to ""https://www.saucedemo.com/""
 2 - go to cart page with items added
 3- click on Checkout button and verify redirection","username ""standard_user""
-password ""secret_sauce""","Windows 11, Microsoft Edge 150.0.4078.13",The Checkout button should be clickable and redirect to the Checkout: Your Information page,the checkout button is clickable and redirect me to the Checkout:YourInformation page,Pass,
+password ""secret_sauce""","Windows 11, Microsoft Edge 150.0.4078.13",Both,The Checkout button should be clickable and redirect to the Checkout: Your Information page,the checkout button is clickable and redirect me to the Checkout:YourInformation page,Pass,
 TC-CKO-002,standard_user,Register in Checkout: Your Information page using valid inputs ,User is logged in with standard user information,"1 - Go to ""https://www.saucedemo.com/""
 2 - Click ""Add to cart"" on first item
 3 - Click cart icon and click checkout
@@ -11,13 +11,13 @@ TC-CKO-002,standard_user,Register in Checkout: Your Information page using valid
 password ""secret_sauce""
 FirstName: omar
 LastName: abdo
-PostalCode: 12345","Windows 11, Microsoft Edge 150.0.4078.13",Redirects to Checkout: Overview page,valid input Redirects to Checkout: Overview page,Pass,
+PostalCode: 12345","Windows 11, Microsoft Edge 150.0.4078.13",Both,Redirects to Checkout: Overview page,valid input Redirects to Checkout: Overview page,Pass,
 TC-CKO-003,standard_user,Register in Checkout: Your Information page without filling mandatory fields,User is logged in with standard user information,"1 - Go to ""https://www.saucedemo.com/""
 2 - Click ""Add to cart"" on first item
 3 - Click cart icon and click checkout
 4 - leave information empty and click continue
 5 - Click Continue in Checkout: Your Information page ","username ""standard_user""
-password ""secret_sauce""","Windows 11, Microsoft Edge 150.0.4078.13","Error message appears: ""Error: First Name is required""","Error message appears: ""Error: First Name is required""",Pass,
+password ""secret_sauce""","Windows 11, Microsoft Edge 150.0.4078.13",Both,"Error message appears: ""Error: First Name is required""","Error message appears: ""Error: First Name is required""",Pass,
 TC-CKO-004,standard_user,Register in Checkout: Your Information page using edge cases inputs ,User is logged in with standard user information,"1 - Go to ""https://www.saucedemo.com/""
 2 - Click ""Add to cart"" on first item
 3 - click on Checkout button in cart page
@@ -28,12 +28,12 @@ TC-CKO-004,standard_user,Register in Checkout: Your Information page using edge 
 password ""secret_sauce""
 FirstName: a
 LastName: [white space]
-PostalCode: 1","Windows 11, Microsoft Edge 150.0.4078.13",System rejects invalid inputs and displays appropriate error message,system accept invalid inputs instead of showing error message for these edge cases,Fail,See BUG-011
+PostalCode: 1","Windows 11, Microsoft Edge 150.0.4078.13",Both,System rejects invalid inputs and displays appropriate error message,system accept invalid inputs instead of showing error message for these edge cases,Fail,See BUG-011
 TC-CKO-005,standard_user,"verify cancel button functionality in Checkout: Your Information page [clickable,redirection]",User is logged in with standard user information ,"1 - Go to ""https://www.saucedemo.com/""
 2 - Click ""Add to cart"" on first item
 3 - Click cart icon and click checkout
 4 - Click cancel in Checkout: Your Information page ","username ""standard_user""
-password ""secret_sauce""","Windows 11, Microsoft Edge 150.0.4078.13",User is redirected back to Cart Page,User is redirected back to Cart Page,Pass,
+password ""secret_sauce""","Windows 11, Microsoft Edge 150.0.4078.13",Both,User is redirected back to Cart Page,User is redirected back to Cart Page,Pass,
 TC-CKO-006,standard_user,"Verify only selected items appear in checkout overview page and correct item[no,name,price]",User is logged in with standard user information,"1 - Go to ""https://www.saucedemo.com/""
 2 - Click ""Add to cart"" on first item
 3 - click on Checkout button in cart page
@@ -43,7 +43,7 @@ TC-CKO-006,standard_user,"Verify only selected items appear in checkout overview
 password ""secret_sauce""
 FirstName: omar
 LastName: abdo
-PostalCode: 12345","Windows 11, Microsoft Edge 150.0.4078.13",Only selected items should be displayed correctly,Only selected items are displayed correctly,Pass,
+PostalCode: 12345","Windows 11, Microsoft Edge 150.0.4078.13",Both,Only selected items should be displayed correctly,Only selected items are displayed correctly,Pass,
 TC-CKO-007,standard_user,verify that shipment serial number change when make a second order compared to the previous one ,User is logged in with standard user information,"1 - Go to ""https://www.saucedemo.com/""
 2 - Click ""Add to cart"" on first item
 3 - Click cart icon and click checkout
@@ -53,42 +53,42 @@ TC-CKO-007,standard_user,verify that shipment serial number change when make a s
 password ""secret_sauce""
 FirstName: omar
 LastName: abdo
-PostalCode: 12345","Windows 11, Microsoft Edge 150.0.4078.13",Shipment serial number should be different ,Shipment serial numbers are the same in all orders,Fail,See BUG-012
+PostalCode: 12345","Windows 11, Microsoft Edge 150.0.4078.13",Both,Shipment serial number should be different ,Shipment serial numbers are the same in all orders,Fail,See BUG-012
 TC-CKO-008,standard_user,verify delivery address functioanlity ,"User is logged in with standard user information
 
 ","1 - Go to ""https://www.saucedemo.com/""
 2 - Click ""Add to cart"" on first item
 3 - click on Checkout button in cart page
 4 - Enter first name, last name, and postal code 
-5 - Click Continue in Checkout: Your Information page",address: 1 belal St.,"Windows 11, Microsoft Edge 150.0.4078.13",address should be visible in the shipment details ,the system doesnt show delivery address input field,Fail,See BUG-013
+5 - Click Continue in Checkout: Your Information page",address: 1 belal St.,"Windows 11, Microsoft Edge 150.0.4078.13",Manual,address should be visible in the shipment details ,the system doesnt show delivery address input field,Fail,See BUG-013
 TC-CKO-009,standard_user,verify payment method functionality ,User is logged in with standard user information,"1 - Go to ""https://www.saucedemo.com/""
 2 - Click ""Add to cart"" on first item
 3 - click on Checkout button in cart page
 4 - Enter first name, last name, and postal code 
-5 - Click Continue in Checkout: Your Information page",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",payment method is chosen sucessfully,the system doesnt give any option about payment method,Fail,See BUG-014
+5 - Click Continue in Checkout: Your Information page",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Manual,payment method is chosen sucessfully,the system doesnt give any option about payment method,Fail,See BUG-014
 TC-CKO-010,standard_user,verify total price is correct,User is logged in with standard user information,"1 - Go to ""https://www.saucedemo.com/""
 2 - add any item to cart and click check out
 3 - enter valid information and click continue
-4 - Verify sum of item prices + tax",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Total price should be correct,the total price is correct,Pass,
+4 - Verify sum of item prices + tax",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Both,Total price should be correct,the total price is correct,Pass,
 TC-CKO-011,standard_user,"verify cancel button functionality in checkout overview page [clickable,redirection]",User is logged in with standard user information,"1 - Go to ""https://www.saucedemo.com/""
 2 - add any item to cart and click check out
 3 - enter valid information and click continue
-4 - click cancel",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Redirects back to products Page,the cancel button Redirects back to products Page,Pass,
+4 - click cancel",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Both,Redirects back to products Page,the cancel button Redirects back to products Page,Pass,
 TC-CKO-012,standard_user,"verify finish button functionality in checkout overview page [clickable,redirection]",User is logged in with standard user information,"1 - Go to ""https://www.saucedemo.com/""
 2 - add any item to cart and click check out
 3 - enter valid information and click continue
-4 - Click Finish and verify redirection to Checkout: Complete!",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Redirects to Checkout: Complete page,the finish button Redirects to Checkout: Complete page,Pass,
+4 - Click Finish and verify redirection to Checkout: Complete!",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Both,Redirects to Checkout: Complete page,the finish button Redirects to Checkout: Complete page,Pass,
 TC-CKO-013,standard_user,verify success message in checkout complete page ,User is logged in with standard user information,"1 - Go to ""https://www.saucedemo.com/""
 2 - add any item to cart and click check out
 3 - enter valid information and click continue
-4 - Click Finish and verify the message",N/A,"Windows 11, Microsoft Edge 150.0.4078.13","success message id Displayed as ""Thank you for your order!""",success message is displayed ,Pass,
+4 - Click Finish and verify the message",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Both,"success message id Displayed as ""Thank you for your order!""",success message is displayed ,Pass,
 TC-CKO-014,standard_user,"verify backhome button functionality in checkout complete page [clickable,redirection]",User is logged in with standard user information,"1 - Go to ""https://www.saucedemo.com/""
 2 - add any item to cart and click check out
 3 - enter valid information and click continue
 4 - Click Finish
-5 - click backhome",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Redirects to Product Catalog page,Back Home redirect to product page,Pass,
+5 - click backhome",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Both,Redirects to Product Catalog page,Back Home redirect to product page,Pass,
 TC-CKO-015,standard_user,Verify user cannot proceed to final checkout without adding an item,User is logged in with standard user information,"1 - Go to ""https://www.saucedemo.com/""
 2 - don't add any item to cart and click check out
 3 - enter valid information and click continue
 4 - Click Finish
-",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Checkout button should be disabled or show an error,the system completed the purchase despite that no item is selected to be baught,Fail,See BUG-015
+",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Both,Checkout button should be disabled or show an error,the system completed the purchase despite that no item is selected to be baught,Fail,See BUG-015

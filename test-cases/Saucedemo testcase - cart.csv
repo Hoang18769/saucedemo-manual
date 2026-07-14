@@ -1,45 +1,49 @@
-TC ID,Role,Test case,Pre-Conditions,Steps ,Test Data,Environment,Expected result ,Actual Result,Pass/Fail,Note
+TC ID,Role,Test case,Pre-Conditions,Steps ,Test Data,Environment,Automation Status,Expected result ,Actual Result,Pass/Fail,Note
 TC-CP-001,standard_user,Verify that a user can add an item to the cart,User is logged in with standard user information,"1. Go to ""https://www.saucedemo.com/""
 2. Navigate to the product page
 3. Click on the ""Add to Cart"" button for the product
-4. Click on the cart icon to open the cart page ",N/A,"Windows 11, Microsoft Edge 150.0.4078.13","Button should change to ""Remove"" and the cart badge should update, Cart page should display the added product	","Button should change to ""Remove"" and the cart badge should update, Cart page should display the added product ",Pass,
+4. Click on the cart icon to open the cart page ",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Both,"Button should change to ""Remove"" and the cart badge should update, Cart page should display the added product	","Button should change to ""Remove"" and the cart badge should update, Cart page should display the added product ",Pass,
 TC-CP-002,standard_user,Verify that a user can remove an item from the cart,User is logged in with standard user information,"1. Go to ""https://www.saucedemo.com/""
 2. Open the cart page
-3. Click the ""Remove"" button next to an item ",N/A,"Windows 11, Microsoft Edge 150.0.4078.13","Item should be removed from the cart, and the cart badge should update","Item should be removed from the cart, and the cart badge should update",Pass,
+3. Click the ""Remove"" button next to an item ",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Both,"Item should be removed from the cart, and the cart badge should update","Item should be removed from the cart, and the cart badge should update",Pass,
 TC-CP-003,standard_user,Verify that a user can proceed to checkout,User is logged in with standard user information,"1. Go to ""https://www.saucedemo.com/""
 2. Open the cart page
-3. Click on the ""Checkout"" button ",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",User should be redirected to the checkout information page,User should be redirected to the checkout information page,Pass,
+3. Click on the ""Checkout"" button ",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Both,User should be redirected to the checkout information page,User should be redirected to the checkout information page,Pass,
 TC-CP-004,standard_user,Verify that a user can continue shopping from the cart page,User is logged in with standard user information,"1. Go to ""https://www.saucedemo.com/""
 2. Open the cart page
-3. Click on the ""Continue Shopping"" button ",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",User should be redirected back to the product listing page,User should be redirected back to the product listing page,Pass,
+3. Click on the ""Continue Shopping"" button ",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Both,User should be redirected back to the product listing page,User should be redirected back to the product listing page,Pass,
 TC-CP-005,standard_user,Verify that the cart badge count updates correctly,User is logged in with standard user information,"1. Go to ""https://www.saucedemo.com/""
 2. Add multiple items to the cart
-3. Observe the cart badge in the top-right corner ",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",The badge should display the correct count,The badge should display the correct count ,Pass,
+3. Observe the cart badge in the top-right corner ",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Both,The badge should display the correct count,The badge should display the correct count ,Pass,
 TC-CP-006,standard_user,Verify the behavior when the cart is empty	,User is logged in with standard user information,"1. Go to ""https://www.saucedemo.com/""
 2. Click on the cart icon
 3. Don't add any item to the cart
-4. Observe the cart content ",N/A,"Windows 11, Microsoft Edge 150.0.4078.13","Cart page should display an empty state message or visual indicator when no items are in cart""",there are no empty state message or visual indicator when no items are in cart,Fail,See BUG-010
+4. Observe the cart content ",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Both,"Cart page should display an empty state message or visual indicator when no items are in cart""",there are no empty state message or visual indicator when no items are in cart,Fail,See BUG-010
 TC-CP-007,standard_user,Verify that a user can add multiple items to the cart,User is logged in with standard user information,"1. Go to ""https://www.saucedemo.com/""
 2. Add multiple items to the cart
 3. Open the cart page 
-4. Check the cart badge count ",N/A,"Windows 11, Microsoft Edge 150.0.4078.13","All added items should be displayed in the cart with correct names, prices, and quantities; cart badge should reflect the total count",All added items should be displayed correctly,Pass,
+4. Check the cart badge count ",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Both,"All added items should be displayed in the cart with correct names, prices, and quantities; cart badge should reflect the total count",All added items should be displayed correctly,Pass,
 TC-CP-008,standard_user,Verify system behavior when adding the item more than one,User is logged in with standard user information,"1. Go to ""https://www.saucedemo.com/""
 2. Open the cart page 
 3. Try to add more than 1 from an item to the cart 
-4. Check cart badge count ",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Each product can only be added once; no quantity selector is available,Confirmed — system does not allow adding more than 1 of each item,Pass,
+4. Check cart badge count ",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Both,Each product can only be added once; no quantity selector is available,Confirmed — system does not allow adding more than 1 of each item,Pass,
 TC-CP-009,standard_user,Verify cart functionality on mobile devices,User is logged in with standard user information,"1. Go to ""https://www.saucedemo.com/""
 2. Open Swag Labs on a mobile browser 
 3. Add an item to the cart 
-4. Open cart page and check layout",N/A,"Android 15, Oneplus nord 3, Chrome 149.0.7827.197","Item should be added successfully, Layout should be responsive and user-friendly","Item should be added successfully, Layout should be responsive and user-friendly",Pass,
+4. Open cart page and check layout",N/A,"Android 15, Oneplus nord 3, Chrome 149.0.7827.197",Manual,"Item should be added successfully, Layout should be responsive and user-friendly","Item should be added successfully, Layout should be responsive and user-friendly",Pass,
 TC-CP-010,standard_user,Verify session persistence of cart items after inactivity,User is logged in with standard user information,"1. Go to ""https://www.saucedemo.com/""
 2. Add items to the cart 
 3. Stay inactive for 30 minutes 
-4. Log back in and check the cart ",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Cart should retain previously added items,Cart should retain previously added items,Pass,
+4. Log back in and check the cart ",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Skipped,Cart should retain previously added items,Cart should retain previously added items,Pass,
 TC-CP-011,standard_user,Verify that cart elements are responsive and aligned on different screen sizes,User is logged in with standard user information,"1. Go to ""https://www.saucedemo.com/""
 2. Open cart on a desktop 
 3. Open cart on a tablet 
 4. Open cart on a mobile ",N/A,"1:Windows 11, Microsoft Edge 150.0.4078.13(full screen, tablet screen on dev tool)
-2:Android 15, Oneplus nord 3, Chrome 149.0.7827.197","No overlapping elements, proper spacing, and readable text","No overlapping elements, proper spacing, and readable text",Pass,
+2:Android 15, Oneplus nord 3, Chrome 149.0.7827.197",Skipped,"No overlapping elements, proper spacing, and readable text","No overlapping elements, proper spacing, and readable text",Pass,
 TC-CP-012,standard_user,"Verify that item names, prices, and descriptions are correctly aligned	",User is logged in with standard user information,"1. Go to ""https://www.saucedemo.com/""
 2. Open the cart 
-3. Resize the window ",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Text should be properly aligned,Text should be properly aligned,Pass,
+3. Resize the window ",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Skipped,Text should be properly aligned,Text should be properly aligned,Pass,
+TC-CP-013,standard_user,Verify cart items persist after browser manual page refresh,"User is logged in, 1 item in cart",N/A — See automation script,N/A,"Windows 11, Microsoft Edge 150.0.4078.14",Playwright,"After page reload, cart still shows same item with correct name and badge count ""1""",N/A — See Playwright report,Pass,
+TC-CP-014,standard_user,Verify removing item from cart updates badge count instantly,"User is logged in, 2 items in cart",N/A — See automation script,N/A,"Windows 11, Microsoft Edge 150.0.4078.15",Playwright,"After removing 1 item, badge immediately updates from ""2"" to ""1""",N/A — See Playwright report,Pass,
+TC-CP-015,standard_user,Verify cart badge disappears when last item removed inside cart view,"User is logged in, 1 item in cart, on cart page",N/A — See automation script,N/A,"Windows 11, Microsoft Edge 150.0.4078.16",Playwright,"After removing last item, cart badge is completely hidden",N/A — See Playwright report,Pass,
+TC-CP-016,N/A,Verify route guard redirects to login when cart URL accessed without valid session,"User has items in cart, cookies cleared",N/A — See automation script,N/A,"Windows 11, Microsoft Edge 150.0.4078.17",Playwright,Navigating to cart.html with cleared cookies redirects to login page,N/A — See Playwright report,Pass,

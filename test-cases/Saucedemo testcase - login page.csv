@@ -1,80 +1,92 @@
-TC ID,Role,Test case,Pre-Conditions,Steps ,Test Data,Environment,Expected result ,Actual Result,Pass/Fail,Note
+TC ID,Role,Test case,Pre-Conditions,Steps ,Test Data,Environment,Automation Status,Expected result ,Actual Result,Pass/Fail,Note
 TC-LP-001,standard_user,Verify login with valid credentials,User is logged out,"1. Go to ""https://www.saucedemo.com/""
 2. Enter valid username and password
 3. Click Login","Username: standard_user 
-Password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",User is successfully logged in and redirected to homepage,User is successfully logged in and redirected to homepage,Pass,
+Password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,User is successfully logged in and redirected to homepage,User is successfully logged in and redirected to homepage,Pass,
 TC-LP-002,locked_out_user,Verify login for locked out user,User is logged out,"1. Go to ""https://www.saucedemo.com/""
 2. Enter valid username and password
 3. Click Login","Username: locked_out_user
-Password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13","Epic sadface: Sorry, this user has been locked out.","Epic sadface: Sorry, this user has been locked out.",Pass,
+Password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,"Epic sadface: Sorry, this user has been locked out.","Epic sadface: Sorry, this user has been locked out.",Pass,
 TC-LP-003,problem_user,Verify login for problem user,User is logged out,"1. Go to ""https://www.saucedemo.com/""
 2. Enter valid username and password
 3. Click Login","Username: problem_user
-Password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13","User is successfully logged in but the UI has bugs (broken images, misaligned elements, etc.)","User is successfully logged in but the UI has bugs (broken images, misaligned elements, etc.)",Pass,UI bugs are expected/intentional per design
+Password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,"User is successfully logged in but the UI has bugs (broken images, misaligned elements, etc.)","User is successfully logged in but the UI has bugs (broken images, misaligned elements, etc.)",Pass,UI bugs are expected/intentional per design
 TC-LP-004,performance_glitch_user,Verify login for performance glitch user,User is logged out,"1. Go to ""https://www.saucedemo.com/""
 2. Enter valid username and password
 3. Click Login","Username: performance_glitch_user
-Password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",User is successfully logged in but experiences performance glitches compared to other users,User is successfully logged in but is significantly slower compared to other users,Pass,UI bugs are expected/intentional per design
+Password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,User is successfully logged in but experiences performance glitches compared to other users,User is successfully logged in but is significantly slower compared to other users,Pass,UI bugs are expected/intentional per design
 TC-LP-005,error_user,Verify login for error user,User is logged out,"1. Go to ""https://www.saucedemo.com/""
 2. Enter valid username and password
 3. Click Login","Username: error_user
-Password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",User is successfully logged in but encounters unexpected behaviors,"User is successfully logged in but encounters unexpected behaviors (cannot remove items, broken sorting, etc.)",Pass,UI bugs are expected/intentional per design
+Password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,User is successfully logged in but encounters unexpected behaviors,"User is successfully logged in but encounters unexpected behaviors (cannot remove items, broken sorting, etc.)",Pass,UI bugs are expected/intentional per design
 TC-LP-006,visual_user,Verify login for visual user,User is logged out,"1. Go to ""https://www.saucedemo.com/""
 2. Enter valid username and password
 3. Click Login","Username: visual_user
-Password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",User is successfully logged in but UI elements may appear broken,"User is successfully logged in but UI elements may appear broken (wrong placement, wrong sizes, etc.)",Pass,UI bugs are expected/intentional per design
+Password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,User is successfully logged in but UI elements may appear broken,"User is successfully logged in but UI elements may appear broken (wrong placement, wrong sizes, etc.)",Pass,UI bugs are expected/intentional per design
 TC-LP-007,all user except locked_out_user,Verify logout functionality,User is logged in,"1. Go to ""https://www.saucedemo.com/""
 2. Click on the menu
-3. Click Logout",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",User is logged out and redirected to the login page,User is logged out and redirected to the login page,Pass,
+3. Click Logout",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Both,User is logged out and redirected to the login page,User is logged out and redirected to the login page,Pass,
 TC-LP-008,all user except locked_out_user,Verify login with incorrect password,User is logged out,"1. Go to ""https://www.saucedemo.com/""
 2. Enter valid username and wrong password
 3. Click Login","Username: visual_user
-Password: secret_sauce1","Windows 11, Microsoft Edge 150.0.4078.13","Epic sadface: Username and password do not match any user in this service","Epic sadface: Username and password do not match any user in this service",Pass,
+Password: secret_sauce1","Windows 11, Microsoft Edge 150.0.4078.13",Both,"Epic sadface: Username and password do not match any user in this service","Epic sadface: Username and password do not match any user in this service",Pass,
 TC-LP-009,locked_out_user,Verify login for locked out user with incorrect password,User is logged out,"1. Go to ""https://www.saucedemo.com/""
 2. Enter locked out username and wrong password
 3. Click Login","Username: locked_out_user
-Password: secret_sauce1","Windows 11, Microsoft Edge 150.0.4078.13","Epic sadface: Username and password do not match any user in this service
+Password: secret_sauce1","Windows 11, Microsoft Edge 150.0.4078.13",Both,"Epic sadface: Username and password do not match any user in this service
 ","Epic sadface: Username and password do not match any user in this service",Pass,
 TC-LP-010,all users,Verify login without entering credentials,User is logged out,"1. Go to ""https://www.saucedemo.com/""
 2. Leave username and password fields empty
-3. Click Login",N/A,"Windows 11, Microsoft Edge 150.0.4078.13","Epic sadface: Username is required","Epic sadface: Username is required",Pass,
+3. Click Login",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Both,"Epic sadface: Username is required","Epic sadface: Username is required",Pass,
 TC-LP-011,all users,Verify login without entering username,User is logged out,"1. Go to ""https://www.saucedemo.com/""
 2. Leave username field empty and enter password
 3. Click Login","Username: [empty]
-Password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13","Epic sadface: Username is required","Epic sadface: Username is required",Pass,
+Password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,"Epic sadface: Username is required","Epic sadface: Username is required",Pass,
 TC-LP-012,all users,Verify login without entering password,User is logged out,"1. Go to ""https://www.saucedemo.com/""
 2. Enter valid username and leave password field empty
 3. Click Login","Username: [all]
-Password: [empty]","Windows 11, Microsoft Edge 150.0.4078.13","Epic sadface: Password is required
+Password: [empty]","Windows 11, Microsoft Edge 150.0.4078.13",Both,"Epic sadface: Password is required
 ","Epic sadface: Password is required
 ",Pass,
 TC-LP-013,all users,Verify case sensitivity of login (username),User is logged out,"1. Go to ""https://www.saucedemo.com/""
 2. Enter username with different letter case 
 3. Click Login","Username: Standard_user 
-Password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Epic sadface: Username and password do not match any user in this service,Epic sadface: Username and password do not match any user in this service,Pass,
+Password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,Epic sadface: Username and password do not match any user in this service,Epic sadface: Username and password do not match any user in this service,Pass,
 TC-LP-014,all users,Verify case sensitivity of login (password),User is logged out,"1. Go to ""https://www.saucedemo.com/""
 2. Enter password with different letter case 
 3. Click Login","Username: standard_user 
-Password: Secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Epic sadface: Username and password do not match any user in this service,Epic sadface: Username and password do not match any user in this service,Pass,
+Password: Secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,Epic sadface: Username and password do not match any user in this service,Epic sadface: Username and password do not match any user in this service,Pass,
 TC-LP-015,all user except locked_out_user,Verify account lockout on multiple failed attempts,User is logged out,"1. Go to ""https://www.saucedemo.com/""
 2. Enter valid username and wrong password
 3. Click Login
 4. Repeat 5 times","Username: [all valid username except locked out user]
-Password: Secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13","Epic sadface: Sorry, your account has been locked due to multiple failed login attempts. Please try again later.","Epic sadface: Username and password do not match any user in this service",Fail,See BUG-001
-TC-LP-016,all users,"Verify navigating to ""https://www.saucedemo.com/inventory.html"" without being logged in",User is logged out,"Go to ""https://www.saucedemo.com/inventory.html""",N/A,"Windows 11, Microsoft Edge 150.0.4078.13","Redirect to https://www.saucedemo.com/ and ""Epic sadface: You can only access '/inventory.html' when you are logged in.""","Redirect to https://www.saucedemo.com/ and ""Epic sadface: You can only access '/inventory.html' when you are logged in.""",Pass,
+Password: Secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,"Epic sadface: Sorry, your account has been locked due to multiple failed login attempts. Please try again later.","Epic sadface: Username and password do not match any user in this service",Fail,See BUG-001
+TC-LP-016,all users,"Verify navigating to ""https://www.saucedemo.com/inventory.html"" without being logged in",User is logged out,"Go to ""https://www.saucedemo.com/inventory.html""",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Both,"Redirect to https://www.saucedemo.com/ and ""Epic sadface: You can only access '/inventory.html' when you are logged in.""","Redirect to https://www.saucedemo.com/ and ""Epic sadface: You can only access '/inventory.html' when you are logged in.""",Pass,
 TC-LP-017,N/A,Verify XSS in username field,User is logged out,"1. Go to ""https://www.saucedemo.com/""
 2. Enter XSS script into username field and enter valid password
 3. Click Login","Username: <script>alert(1)</script>
-Password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",The script is not executed and Epic sadface: Username and password do not match any user in this service,The script is not executed and Epic sadface: Username and password do not match any user in this service,Pass,
+Password: secret_sauce","Windows 11, Microsoft Edge 150.0.4078.13",Both,The script is not executed and Epic sadface: Username and password do not match any user in this service,The script is not executed and Epic sadface: Username and password do not match any user in this service,Pass,
 TC-LP-018,all users,Verify login with whitespace in username and password,User is logged out,"1. Go to ""https://www.saucedemo.com/""
 2. Enter username and password with whitespace
 3. Click Login
 ","Username: standard _user 
-Password: secret_sauce ","Windows 11, Microsoft Edge 150.0.4078.13",Epic sadface: Username and password do not match any user in this service,Epic sadface: Username and password do not match any user in this service,Pass,
+Password: secret_sauce ","Windows 11, Microsoft Edge 150.0.4078.13",Both,Epic sadface: Username and password do not match any user in this service,Epic sadface: Username and password do not match any user in this service,Pass,
 TC-LP-019,all user except locked_out_user,Verify click back button after logged out,User is logged in,"1. Go to ""https://www.saucedemo.com/""
 2. Click log out button on the sidebar
-3. Click back button on browser",N/A,"Windows 11, Microsoft Edge 150.0.4078.13","Redirect to https://www.saucedemo.com/ and ""Epic sadface: You can only access '/inventory.html' when you are logged in.""","Redirect to https://www.saucedemo.com/ and ""Epic sadface: You can only access '/inventory.html' when you are logged in.""",Pass,
-TC-LP-020,all user except locked_out_user,Verify click back button after logged in,User is logged out,"1. Go to ""https://www.saucedemo.com/""
+3. Click back button on browser",N/A,"Windows 11, Microsoft Edge 150.0.4078.13",Both,"Redirect to https://www.saucedemo.com/ and ""Epic sadface: You can only access '/inventory.html' when you are logged in.""","Redirect to https://www.saucedemo.com/ and ""Epic sadface: You can only access '/inventory.html' when you are logged in.""",Pass,
+TC-LP-020,all user except locked_out_user,Verify click back button after logged in,User is logged out,"1. Go to saucedemo.com
 2. Enter valid username and password
-3. Click Login","Username: standard _user 
-Password: secret_sauce ","Windows 11, Microsoft Edge 150.0.4078.13",Redirect to https://www.saucedemo.com/inventory.html,Redirect to https://www.saucedemo.com/ ,Fail,See BUG-002
+3. Click Login
+4. Click browser Back button
+5. Observe URL","Username: standard _user 
+Password: secret_sauce ","Windows 11, Microsoft Edge 150.0.4078.13",Both,Redirect to https://www.saucedemo.com/inventory.html,Redirect to https://www.saucedemo.com/ ,Fail,See BUG-002
+TC-LP-021,N/A,Verify validation error when username contains internal spaces,User is logged out,N/A — See automation script,See testData.ts,"Windows 11, Microsoft Edge 150.0.4078.14",Playwright,Epic sadface: Username and password do not match any user in this service,N/A — See Playwright report,,Automation Only
+TC-LP-022,N/A,Verify SQL injection payload mitigation in username field,User is logged out,N/A — See automation script,See testData.ts,"Windows 11, Microsoft Edge 150.0.4078.15",Playwright,Epic sadface: Username and password do not match any user in this service. No unauthorized access granted.,N/A — See Playwright report,,Automation Only
+TC-LP-023,N/A,Verify system handling when username exceeds boundary length,User is logged out,N/A — See automation script,See testData.ts,"Windows 11, Microsoft Edge 150.0.4078.16",Playwright,Epic sadface: Username and password do not match any user in this service. No crash or unexpected behavior.,N/A — See Playwright report,,Automation Only
+TC-LP-024,N/A,Verify validation error when username contains special characters,User is logged out,N/A — See automation script,See testData.ts,"Windows 11, Microsoft Edge 150.0.4078.17",Playwright,Epic sadface: Username and password do not match any user in this service,N/A — See Playwright report,,Automation Only
+TC-LP-025,N/A,Verify password field masking default state,User is logged out,N/A — See automation script,See testData.ts,"Windows 11, Microsoft Edge 150.0.4078.18",Playwright,"Password field has type=""password"" — characters are masked by default",N/A — See Playwright report,,Automation Only
+TC-LP-026,N/A,Verify placeholder text values for username and password fields,User is logged out,N/A — See automation script,See testData.ts,"Windows 11, Microsoft Edge 150.0.4078.19",Playwright,"Username field placeholder: ""Username"" / Password field placeholder: ""Password""",N/A — See Playwright report,,Automation Only
+TC-LP-027,standard_user,Verify form submission when pressing Enter key on keyboard,User is logged out,N/A — See automation script,See testData.ts,"Windows 11, Microsoft Edge 150.0.4078.20",Playwright,Form submitted. Redirect to inventory.html,N/A — See Playwright report,,Automation Only
+TC-LP-028,N/A,Verify Tab key focus traversal order between input fields,User is logged out,N/A — See automation script,See testData.ts,"Windows 11, Microsoft Edge 150.0.4078.21",Playwright,Focus on username → Tab → focus moves to password field,N/A — See Playwright report,,Automation Only
+TC-LP-029,standard_user,Verify active session persists upon manual page refresh,User is logged out,N/A — See automation script,See testData.ts,"Windows 11, Microsoft Edge 150.0.4078.22",Playwright,Page reloads and remains on inventory.html. Session not interrupted.,N/A — See Playwright report,,Automation Only
+TC-LP-030,standard_user,Verify session synchronization when opening inventory URL in a new browser tab,User is logged in on current tab,N/A — See automation script,See testData.ts,"Windows 11, Microsoft Edge 150.0.4078.23",Playwright,New tab opens inventory.html successfully using existing session. No re-login required.,N/A — See Playwright report,,Automation Only
