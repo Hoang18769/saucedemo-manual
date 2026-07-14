@@ -1,0 +1,14 @@
+{
+  "name": "saucedemo",
+  "version": "1.0.0",
+  "description": "Manual QA portfolio project targeting https://www.saucedemo.com — a demo \r e-commerce site with 6 built-in user accounts designed to simulate different \r application behaviors. Built to demonstrate entry-level manual testing skills \r including test case design, bug reporting, and defect documentation.",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.0"
+  }
+}

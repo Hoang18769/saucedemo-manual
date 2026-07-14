@@ -1,0 +1,57 @@
+import { Page, Locator } from '@playwright/test';
+
+export class LoginPage {
+  private readonly page: Page;
+  private readonly usernameInput: Locator;
+  private readonly passwordInput: Locator;
+  private readonly loginButton: Locator;
+  private readonly errorMessageContainer: Locator;
+
+  constructor(page: Page) {
+    this.page = page;
+    
+    this.usernameInput = page.locator('[data-test="username"]');
+    this.passwordInput = page.locator('[data-test="password"]');
+    this.errorMessageContainer = page.locator('[data-test="error"]');
+    
+    this.loginButton = page.locator('[data-test="login-button"]');
+  }
+
+  async navigate() {
+    await this.page.goto('https://www.saucedemo.com/');
+  }
+
+  /**
+   * @param username Tên đăng nhập
+   * @param password Mật khẩu
+   */
+  async login(username: string, password: string) {
+    await this.usernameInput.fill(username);
+    await this.passwordInput.fill(password);
+    await this.loginButton.click();
+  }
+
+  async fillUsername(username: string) {
+    await this.usernameInput.fill(username);
+  }
+
+  async fillPassword(password: string) {
+    await this.passwordInput.fill(password);
+  }
+
+  async clickLogin() {
+    await this.loginButton.click();
+  }
+
+
+  async getErrorMessageText(): Promise<string> {
+    return (await this.errorMessageContainer.textContent()) || '';
+  }
+
+  /**
+   * Kiểm tra xem thông báo lỗi có đang hiển thị trên giao diện hay không
+   */
+  async isErrorMessageVisible(): Promise<boolean> {
+    return await this.errorMessageContainer.isVisible();
+  }
+}
